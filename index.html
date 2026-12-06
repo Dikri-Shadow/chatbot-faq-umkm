@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo Chatbot FAQ UMKM, Kedai Kopi Senja (Contoh)</title>
+    <meta
+      name="description"
+      content="Demo chatbot FAQ untuk UMKM. Toko di halaman ini fiktif dan hanya contoh. Chatbot menjawab katalog, harga, jam buka, lokasi, dan menyusun ringkasan order ke WhatsApp."
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        color: #1c1917;
+        background: #fffbeb;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 20px 120px;
+      }
+      .label-contoh {
+        display: inline-block;
+        padding: 6px 12px;
+        border: 1px solid #92400e;
+        border-radius: 999px;
+        color: #92400e;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      h1 {
+        font-size: clamp(32px, 6vw, 48px);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin: 20px 0 12px;
+      }
+      .menu {
+        margin-top: 36px;
+        border-top: 1px solid #e7e5e4;
+      }
+      .menu div {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid #e7e5e4;
+      }
+      footer {
+        margin-top: 48px;
+        color: #57534e;
+        font-size: 14px;
+      }
+    </style>
+    <link rel="stylesheet" href="chatbot.css" />
+  </head>
+  <body>
+    <main>
+      <span class="label-contoh">Contoh demo, toko fiktif</span>
+      <h1>Kedai Kopi Senja</h1>
+      <p>
+        Halaman ini hanya contoh untuk memperlihatkan chatbot FAQ UMKM yang
+        terpasang di pojok kanan bawah. Tokonya tidak nyata, harga dan alamat
+        juga contoh. Tekan tombol <strong>Tanya toko</strong> untuk mencoba:
+        tanya katalog, harga, jam buka, lokasi, atau cara pesan, lalu susun
+        order dan kirim ringkasannya ke WhatsApp.
+      </p>
+      <section class="menu" aria-label="Menu contoh">
+        <div><span>Kopi Susu Senja</span><strong>Rp15.000</strong></div>
+        <div><span>Americano</span><strong>Rp12.000</strong></div>
+        <div><span>Matcha Latte</span><strong>Rp18.000</strong></div>
+        <div><span>Roti Bakar Cokelat</span><strong>Rp10.000</strong></div>
+        <div><span>Kentang Goreng</span><strong>Rp12.000</strong></div>
+      </section>
+      <footer>
+        Chatbot ini rule-based, bukan AI. Nomor WhatsApp di demo adalah nomor
+        contoh dan wajib diganti sebelum dipakai toko sungguhan.
+      </footer>
+    </main>
+    <script src="config.js"></script>
+    <script src="logic.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
