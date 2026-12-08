@@ -14,6 +14,10 @@
     { intent: "katalog", kata: ["katalog", "menu", "produk", "jual apa", "ada apa", "daftar"] },
     // jam-buka sebelum harga, supaya "buka jam berapa" tidak tertangkap kata "berapa"
     { intent: "jam-buka", kata: ["jam buka", "buka jam", "tutup jam", "jam operasional", "buka sampai", "masih buka"] },
+    // pembayaran dan pengiriman sebelum harga, supaya "ongkir berapa"
+    // dan "bayar berapa caranya" tidak tertangkap kata "berapa"
+    { intent: "pembayaran", kata: ["pembayaran", "bayar", "qris", "transfer", "tunai", "cod", "e wallet", "ewallet", "dana", "ovo", "gopay"] },
+    { intent: "pengiriman", kata: ["pengiriman", "ongkir", "ongkos kirim", "kirim", "antar", "delivery", "diantar", "ambil sendiri", "pickup"] },
     { intent: "harga", kata: ["harga", "berapa", "price", "tarif"] },
     { intent: "lokasi", kata: ["lokasi", "alamat", "dimana", "di mana", "maps", "tempatnya"] },
     { intent: "cara-pesan", kata: ["cara pesan", "cara order", "pesan gimana", "order gimana", "beli gimana", "checkout"] },
