@@ -22,6 +22,8 @@
     { label: "Jam buka", intent: "jam-buka" },
     { label: "Lokasi", intent: "lokasi" },
     { label: "Cara pesan", intent: "cara-pesan" },
+    { label: "Pembayaran", intent: "pembayaran" },
+    { label: "Pengiriman", intent: "pengiriman" },
     { label: "Keranjang saya", intent: "keranjang" },
   ];
 
@@ -155,6 +157,21 @@
           "bot"
         );
         break;
+      case "pembayaran":
+        // Fallback untuk config lama yang belum punya field pembayaran.
+        tambahPesan(
+          config.pembayaran ||
+            "Soal pembayaran, admin yang akan mengonfirmasi lewat WhatsApp setelah order masuk.",
+          "bot"
+        );
+        break;
+      case "pengiriman":
+        tambahPesan(
+          config.pengiriman ||
+            "Soal pengiriman dan ongkir, admin yang akan mengonfirmasi lewat WhatsApp setelah order masuk.",
+          "bot"
+        );
+        break;
       case "keranjang":
         tampilkanKeranjang();
         break;
@@ -166,7 +183,7 @@
         break;
       default:
         tambahPesan(
-          "Maaf, saya belum paham. Saya hanya bisa menjawab soal katalog, harga, jam buka, lokasi, cara pesan, dan keranjang. " +
+          "Maaf, saya belum paham. Saya hanya bisa menjawab soal katalog, harga, jam buka, lokasi, cara pesan, pembayaran, pengiriman, dan keranjang. " +
           "Untuk pertanyaan lain, hubungi admin lewat WhatsApp.",
           "bot"
         );
