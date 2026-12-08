@@ -1,6 +1,6 @@
 # Chatbot FAQ UMKM
 
-Chatbot tanya jawab sederhana untuk website usaha kecil. Pelanggan bisa bertanya soal katalog, harga, jam buka, lokasi, cara pesan, pembayaran, dan pengiriman, menyusun keranjang dari katalog, lalu mengirim ringkasan order ke WhatsApp admin.
+Chatbot tanya jawab sederhana untuk website usaha kecil. Pelanggan bisa bertanya soal katalog, harga, jam buka, lokasi, dan cara pesan, menyusun keranjang dari katalog, lalu mengirim ringkasan order ke WhatsApp admin.
 
 Vanilla HTML, CSS, dan JavaScript. Tanpa build step, tanpa dependensi, tanpa server. Tempel di website mana pun.
 
@@ -37,8 +37,6 @@ Semua data toko ada di satu file, `config.js`:
 - `sapaan`, pesan pertama dari chatbot
 - `jamBuka`, teks jam operasional
 - `lokasi` dan `mapsUrl`, alamat dan tautan peta
-- `pembayaran`, teks metode bayar yang diterima toko. Boleh dikosongkan, chatbot akan mengarahkan ke admin
-- `pengiriman`, teks cara pengiriman dan ongkir. Boleh dikosongkan, chatbot akan mengarahkan ke admin
 - `whatsapp`, nomor admin format `62xxxxxxxxxxx` tanpa tanda `+` dan tanpa spasi
 - `katalog`, daftar produk. Tiap produk punya `id` unik, `nama`, `harga` dalam rupiah berupa angka, dan `satuan`
 
@@ -50,7 +48,7 @@ Contoh menambah produk:
 
 ## Cara kerja
 
-- Quick reply untuk katalog, harga, jam buka, lokasi, cara pesan, pembayaran, pengiriman, dan keranjang
+- Quick reply untuk katalog, harga, jam buka, lokasi, cara pesan, dan keranjang
 - Pertanyaan bebas dicocokkan dengan kata kunci bahasa Indonesia di `logic.js`
 - Keranjang disusun dari tombol "+ Keranjang" pada daftar produk
 - Ringkasan order membuka tautan `wa.me` dengan pesan yang sudah terisi, pelanggan tinggal menekan kirim di WhatsApp

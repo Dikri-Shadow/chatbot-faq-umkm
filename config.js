@@ -12,8 +12,6 @@
       "Halo, selamat datang di Kedai Kopi Senja. Ini toko contoh untuk demo. Silakan tanya katalog, harga, jam buka, lokasi, atau cara pesan.",
     jamBuka: "Senin sampai Sabtu, pukul 08.00-21.00 WIB. Minggu tutup.",
     lokasi: "Jl. Contoh Raya No. 1, Sukabumi (alamat contoh)",
-    pembayaran: "Tunai, QRIS, dan transfer bank. Detailnya dikonfirmasi admin lewat WhatsApp setelah order masuk. (contoh)",
-    pengiriman: "Ambil sendiri di toko, atau diantar untuk area sekitar toko. Ongkir dihitung admin sesuai jarak. (contoh)",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sukabumi",
     // GANTI dengan nomor WhatsApp toko kamu, format 62xxxxxxxxxxx tanpa tanda +
     whatsapp: "6281200000000",

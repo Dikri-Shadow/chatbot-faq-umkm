@@ -23,22 +23,6 @@ test("cocokkanIntent mengenali pertanyaan umum bahasa Indonesia", () => {
   assert.equal(logic.cocokkanIntent("terima kasih"), "terima-kasih");
 });
 
-test("cocokkanIntent mengenali pembayaran dan pengiriman", () => {
-  assert.equal(logic.cocokkanIntent("bisa bayar pakai qris?"), "pembayaran");
-  assert.equal(logic.cocokkanIntent("pembayarannya gimana kak"), "pembayaran");
-  assert.equal(logic.cocokkanIntent("bisa cod tidak"), "pembayaran");
-  assert.equal(logic.cocokkanIntent("ongkirnya berapa?"), "pengiriman");
-  assert.equal(logic.cocokkanIntent("bisa diantar ke rumah?"), "pengiriman");
-  assert.equal(logic.cocokkanIntent("pengiriman berapa lama"), "pengiriman");
-  // "berapa" saja tetap harga, bukan pengiriman
-  assert.equal(logic.cocokkanIntent("kopi susu berapa"), "harga");
-});
-
-test("config contoh punya teks pembayaran dan pengiriman berlabel contoh", () => {
-  assert.match(config.pembayaran, /contoh/i);
-  assert.match(config.pengiriman, /contoh/i);
-});
-
 test("cocokkanIntent jujur saat tidak paham", () => {
   assert.equal(logic.cocokkanIntent("cuaca hari ini gimana"), "tidak-paham");
   assert.equal(logic.cocokkanIntent(""), "tidak-paham");
